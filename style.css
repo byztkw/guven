@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+header {
+    background-color: #003366;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+.hero {
+    background-image: url("images/hero-bg.jpg"); /* yeni hero görsel */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    min-height: 300px;
+}
+
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+/* Intro */
+.intro {
+    background-color: white;
+    text-align: center;
+    padding: 40px 20px;
+    color: #333;
+}
+
+/* About */
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+.about img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* Services */
+.services {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.service-box {
+    display: inline-block;
+    width: 220px;
+    margin: 15px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.service-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.service-box h3 {
+    color: #003366;
+}
+
+/* Contact */
+.contact {
+    background-color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #003366;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+html {
+    scroll-padding-top: 70px; /* header yüksekliğine göre ayarla */
+}
